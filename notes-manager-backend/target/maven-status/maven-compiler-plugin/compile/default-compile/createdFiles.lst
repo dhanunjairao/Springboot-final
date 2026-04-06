@@ -1,0 +1,14 @@
+com/example/notesmanager/service/UserService.class
+com/example/notesmanager/security/SecurityConfig.class
+com/example/notesmanager/entity/User.class
+com/example/notesmanager/dto/AuthRequest.class
+com/example/notesmanager/dto/AuthResponse.class
+com/example/notesmanager/repository/UserRepository.class
+com/example/notesmanager/security/AppUserDetailsService.class
+com/example/notesmanager/repository/NoteRepository.class
+com/example/notesmanager/dto/NoteRequest.class
+com/example/notesmanager/controller/NoteController.class
+com/example/notesmanager/NotesManagerApplication.class
+com/example/notesmanager/service/NoteService.class
+com/example/notesmanager/entity/Note.class
+com/example/notesmanager/controller/AuthController.class
